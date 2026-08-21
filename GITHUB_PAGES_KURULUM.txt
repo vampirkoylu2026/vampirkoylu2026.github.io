@@ -1,0 +1,26 @@
+VAMPİR KÖYLÜ - GITHUB PAGES YAYINLAMA
+
+1) GitHub hesabına giriş yap.
+2) Yeni PUBLIC repository oluştur: KULLANICIADIN.github.io
+   Örnek kullanıcı adı sinanbac ise repo: sinanbac.github.io
+3) Bu legal-site klasörünün İÇİNDEKİ dosyaları repository'nin köküne yükle:
+   index.html
+   privacy-policy.html
+   privacy-policy-en.html
+   terms-of-use.html
+   terms-of-use-en.html
+   support.html
+   app-ads.txt
+4) GitHub -> repository -> Settings -> Pages.
+5) Source: Deploy from a branch.
+6) Branch: main, Folder: /(root), Save.
+7) Yayından sonra örnek adresler:
+   https://KULLANICIADIN.github.io/
+   https://KULLANICIADIN.github.io/privacy-policy.html
+   https://KULLANICIADIN.github.io/terms-of-use.html
+   https://KULLANICIADIN.github.io/support.html
+   https://KULLANICIADIN.github.io/app-ads.txt
+
+ÖNEMLİ:
+- app-ads.txt mutlaka site kökünde olmalı.
+- HTML dosyalarındaki {{DEVELOPER_NAME}}, {{SUPPORT_EMAIL}} ve {{GOVERNING_LAW_COUNTRY}} alanlarını yayından önce doldur.
